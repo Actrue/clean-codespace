@@ -1,0 +1,20 @@
+[package]
+name = "clean-codespace"
+version = "0.3.0"
+edition = "2021"
+authors = ["factrue"]
+description = "一个智能的项目构建目录清理工具，支持验证真实性"
+license = "MIT"
+repository = "https://github.com/yourusername/clean-codespace"
+
+[features]
+test = []
+
+[dependencies]
+walkdir = "2.5.0"
+clap = { version = "4.3", features = ["derive"] }
+anyhow = "1.0"
+inquire = "0.7"
+humansize = "2.1"
+dirs = "5.0"
+rayon = "1.10"
